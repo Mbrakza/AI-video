@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reelframe — AI Video Generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:oklch(16% 0.004 280);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:oklch(16% 0.004 280);text-decoration:none}
+  a:hover{color:oklch(45% 0.14 264)}
+  ::selection{background:oklch(85% 0.06 264 / .5)}
+</style>
+</head>
+<body>
+
+<div style="position:relative">
+
+  <!-- NAV -->
+  <nav style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px 56px;backdrop-filter:blur(10px);background:oklch(100% 0 0 / .85);border-bottom:1px solid oklch(0% 0 0 / .07)">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div style="width:28px;height:28px;border-radius:8px;background:oklch(16% 0.004 280)"></div>
+      <span style="font-weight:700;font-size:18px;letter-spacing:-0.01em">Reelframe</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:34px;font-size:14.5px;color:oklch(38% 0.004 280)">
+      <a href="#" style="color:inherit">Features</a>
+      <a href="#" style="color:inherit">Pricing</a>
+      <a href="#" style="color:inherit">Templates</a>
+      <a href="#" style="color:inherit">Reviews</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:18px">
+      <a href="#" style="color:oklch(30% 0.004 280);font-size:14.5px">Log in</a>
+      <button style="border:none;cursor:pointer;padding:11px 20px;border-radius:9px;font:600 14.5px 'Inter';color:#fff;background:oklch(16% 0.004 280)">Sign up free</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:110px 56px 120px;max-width:1360px;margin:0 auto">
+    <div>
+      <div style="display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:100px;border:1px solid oklch(0% 0 0 / .1);font-size:13px;color:oklch(38% 0.004 280);margin-bottom:28px">
+        <span style="width:6px;height:6px;border-radius:50%;background:oklch(60% 0.15 150)"></span> New: 4K generation now live
+      </div>
+      <h1 style="font-weight:700;font-size:56px;line-height:1.08;letter-spacing:-0.025em;margin:0 0 24px;color:oklch(14% 0.004 280)">Turn text into video.<br>In under 3 minutes.</h1>
+      <p style="font-size:18px;line-height:1.6;color:oklch(42% 0.006 280);max-width:460px;margin:0 0 36px">Describe your idea in plain language and get a polished, on-brand video — ready for social, ads, or product launches.</p>
+      <div style="display:flex;gap:14px;margin-bottom:30px">
+        <button style="border:none;cursor:pointer;padding:15px 26px;border-radius:10px;font:600 15.5px 'Inter';color:#fff;background:oklch(16% 0.004 280)">Generate free video</button>
+        <button style="border:1px solid oklch(0% 0 0 / .14);background:transparent;cursor:pointer;padding:15px 24px;border-radius:10px;font:600 15.5px 'Inter';color:oklch(16% 0.004 280);display:flex;align-items:center;gap:8px">▶ Watch demo</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;color:oklch(42% 0.006 280);font-size:14px">
+        <span style="color:oklch(55% 0.15 70)">★★★★★</span> Trusted by 50,000+ creators
+      </div>
+    </div>
+    <div style="position:relative">
+      <div style="border-radius:20px;overflow:hidden;border:1px solid oklch(0% 0 0 / .09);box-shadow:0 24px 60px oklch(0% 0 0 / .1)">
+        <div style="aspect-ratio:16/10;background:repeating-linear-gradient(135deg,oklch(95% 0.003 90),oklch(95% 0.003 90) 12px,oklch(92% 0.003 90) 12px,oklch(92% 0.003 90) 24px);display:flex;align-items:center;justify-content:center;position:relative">
+          <div style="width:70px;height:70px;border-radius:50%;background:oklch(100% 0 0 / .8);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;font-size:24px;color:oklch(16% 0.004 280);border:1px solid oklch(0% 0 0 / .08)">▶</div>
+          <span style="position:absolute;bottom:16px;left:16px;font:500 12px 'JetBrains Mono';color:oklch(52% 0.006 280)">video preview / product demo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section style="padding:10px 56px 90px;max-width:1200px;margin:0 auto;text-align:center">
+    <div style="font:500 12px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;color:oklch(55% 0.006 280);margin-bottom:26px">Trusted by teams at</div>
+    <div style="display:flex;justify-content:center;gap:56px;flex-wrap:wrap;opacity:.5">
+      <span style="font-weight:700;font-size:17px">Brandline</span>
+      <span style="font-weight:700;font-size:17px">Northfield</span>
+      <span style="font-weight:700;font-size:17px">Piston Co.</span>
+      <span style="font-weight:700;font-size:17px">Kindred</span>
+      <span style="font-weight:700;font-size:17px">Vaultly</span>
+      <span style="font-weight:700;font-size:17px">Orbitex</span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section style="padding:70px 56px 120px;max-width:1300px;margin:0 auto">
+    <div style="text-align:center;margin-bottom:56px">
+      <h2 style="font-size:36px;font-weight:700;letter-spacing:-0.02em;margin:0 0 12px">Everything you need to create</h2>
+      <p style="color:oklch(45% 0.006 280);font-size:16px;margin:0">One platform, from first prompt to final export.</p>
+    </div>
+    <div id="features-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:oklch(0% 0 0 / .07);border:1px solid oklch(0% 0 0 / .07);border-radius:16px;overflow:hidden"></div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section style="padding:70px 56px 120px;max-width:1200px;margin:0 auto;text-align:center;background:oklch(98% 0.003 90);border-radius:28px">
+    <h2 style="font-size:36px;font-weight:700;letter-spacing:-0.02em;margin:0 0 56px;padding-top:12px">From prompt to video</h2>
+    <div id="steps-row" style="display:flex;align-items:flex-start;justify-content:center;gap:8px"></div>
+    <button style="margin-top:50px;border:none;cursor:pointer;padding:15px 28px;border-radius:10px;font:600 15.5px 'Inter';color:#fff;background:oklch(16% 0.004 280)">Generate free video</button>
+  </section>
+
+  <!-- TEMPLATES -->
+  <section style="padding:70px 56px 120px;max-width:1300px;margin:0 auto">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:30px">
+      <h2 style="font-size:30px;font-weight:700;letter-spacing:-0.02em;margin:0">Start from a template</h2>
+      <a href="#" style="font-size:14.5px">View all templates →</a>
+    </div>
+    <div id="templates-row" style="display:flex;gap:20px;overflow-x:auto;padding-bottom:8px"></div>
+  </section>
+
+  <!-- AI CAPABILITIES -->
+  <section style="padding:70px 56px 120px;max-width:1300px;margin:0 auto">
+    <h2 style="font-size:36px;font-weight:700;letter-spacing:-0.02em;text-align:center;margin:0 0 56px">Powered by advanced AI</h2>
+    <div id="capabilities-col" style="display:flex;flex-direction:column;gap:70px"></div>
+  </section>
+
+  <!-- PRICING -->
+  <section style="padding:70px 56px 120px;max-width:1200px;margin:0 auto;text-align:center">
+    <h2 style="font-size:36px;font-weight:700;letter-spacing:-0.02em;margin:0 0 14px">Simple pricing</h2>
+    <p style="color:oklch(45% 0.006 280);font-size:16px;margin:0 0 30px">Cancel anytime. No hidden fees.</p>
+    <div style="display:inline-flex;padding:5px;border-radius:100px;background:oklch(96% 0.003 90);border:1px solid oklch(0% 0 0 / .07);margin-bottom:48px">
+      <button id="btn-monthly" style="border:none;cursor:pointer;padding:9px 20px;border-radius:100px;font:600 14px 'Inter'">Monthly</button>
+      <button id="btn-yearly" style="border:none;cursor:pointer;padding:9px 20px;border-radius:100px;font:600 14px 'Inter'">Yearly — 2 months free</button>
+    </div>
+    <div id="plans-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:center;text-align:left"></div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section style="padding:70px 56px 120px;max-width:1300px;margin:0 auto">
+    <h2 style="font-size:36px;font-weight:700;letter-spacing:-0.02em;text-align:center;margin:0 0 48px">Loved by creators &amp; teams</h2>
+    <div id="testimonials-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:oklch(0% 0 0 / .07);border:1px solid oklch(0% 0 0 / .07);border-radius:16px;overflow:hidden"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding:70px 56px 120px;max-width:880px;margin:0 auto">
+    <h2 style="font-size:36px;font-weight:700;letter-spacing:-0.02em;text-align:center;margin:0 0 40px">Frequently asked questions</h2>
+    <div id="faq-list" style="display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:1px solid oklch(0% 0 0 / .08)"></div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section style="margin:0 auto 90px;max-width:1300px;padding:70px 40px;border-radius:24px;text-align:center;background:oklch(16% 0.004 280)">
+    <h2 style="font-size:34px;font-weight:700;letter-spacing:-0.02em;margin:0 0 14px;color:#fff">Ready to create your first AI video?</h2>
+    <p style="color:oklch(70% 0.006 280);font-size:16px;margin:0 0 30px">Join 50,000+ creators making video content in minutes, not days.</p>
+    <button style="border:none;cursor:pointer;padding:16px 30px;border-radius:10px;font:600 16px 'Inter';color:oklch(16% 0.004 280);background:#fff">Generate free video</button>
+    <div style="font-size:13px;color:oklch(60% 0.006 280);margin-top:14px">No credit card required</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding:60px 56px 40px;border-top:1px solid oklch(0% 0 0 / .07);max-width:1300px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:40px;margin-bottom:44px">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+          <div style="width:24px;height:24px;border-radius:7px;background:oklch(16% 0.004 280)"></div>
+          <span style="font-weight:700;font-size:16px">Reelframe</span>
+        </div>
+        <div style="color:oklch(48% 0.006 280);font-size:13.5px;line-height:1.6;max-width:220px">AI video generation for creators, marketers, and teams.</div>
+      </div>
+      <div id="footer-cols" style="display:contents"></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;padding-top:24px;border-top:1px solid oklch(0% 0 0 / .07);color:oklch(50% 0.006 280);font-size:13px">
+      <span>© 2026 Reelframe, Inc.</span>
+      <div style="display:flex;gap:22px">
+        <a href="#" style="font-size:13px">Privacy</a>
+        <a href="#" style="font-size:13px">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+// ---- Static content (ported from the .dc.html x-dc logic block) ----
+const features = [
+  { icon: '✎', title: 'Text-to-video', desc: 'Turn a written prompt into a fully produced video with scenes, motion, and voiceover.' },
+  { icon: '🎙', title: 'AI voiceover', desc: 'Natural-sounding narration in dozens of languages and voice styles.' },
+  { icon: '⬚', title: 'Brand kit', desc: 'Lock in your logo, colors, and fonts so every export stays on-brand.' },
+  { icon: '⏱', title: 'Fast rendering', desc: 'Get a finished video in under 3 minutes, even in 4K.' },
+  { icon: '⇄', title: 'Auto resize', desc: 'One video, reformatted for every platform and aspect ratio automatically.' },
+  { icon: '☁', title: 'Cloud library', desc: 'Every project, asset, and version saved and searchable in one place.' }
+];
+const steps = [
+  { n: 1, title: 'Write a prompt', desc: 'Describe the video you want in a sentence or two.', hasArrow: true },
+  { n: 2, title: 'Customize', desc: 'Pick a style, voice, and pacing — or let AI decide.', hasArrow: true },
+  { n: 3, title: 'Export', desc: 'Download in any format, ready to publish.', hasArrow: false }
+];
+const templates = [
+  { tag: 'social ad', name: 'Product Launch' },
+  { tag: 'explainer', name: 'How It Works' },
+  { tag: 'reel', name: 'Behind the Scenes' },
+  { tag: 'testimonial', name: 'Customer Story' },
+  { tag: 'promo', name: 'Seasonal Sale' }
+];
+const capabilities = [
+  { visualLabel: 'scene generation', title: 'Scene-aware generation', desc: 'The AI plans shots, transitions, and pacing from your script — no storyboard needed.', dir: 'ltr' },
+  { visualLabel: 'voice + music', title: 'Voice & soundtrack matching', desc: 'Narration and music are generated to match the tone and length of your video.', dir: 'rtl' },
+  { visualLabel: 'style transfer', title: 'Style-consistent visuals', desc: 'Every scene shares a coherent look, so the final video feels like one production.', dir: 'ltr' }
+];
+const testimonials = [
+  { quote: 'We cut our ad production time from two weeks to one afternoon.', name: 'Maya Chen', role: 'Marketing Lead, Northfield' },
+  { quote: 'The output quality is good enough to publish straight to our socials.', name: 'Diego Ruiz', role: 'Creator, 400K followers' },
+  { quote: 'Our whole small team runs product videos through it now.', name: 'Priya Shah', role: 'Founder, Kindred' }
+];
+const faqData = [
+  { q: 'How long does it take to generate a video?', a: 'Most videos render in under 3 minutes, depending on length and complexity.' },
+  { q: 'What can I use the videos for?', a: 'Social posts, ads, product demos, internal comms — commercial use is included on all paid plans.' },
+  { q: 'Do I need editing experience?', a: 'No. Describe your idea in plain text and the AI handles scripting, visuals, and pacing.' },
+  { q: 'Can I bring my own brand assets?', a: 'Yes, upload logos, fonts, and colors so every export stays on-brand.' }
+];
+const footerCols = [
+  { title: 'Product', links: ['Features', 'Pricing', 'Templates'] },
+  { title: 'Company', links: ['About', 'Careers', 'Blog'] },
+  { title: 'Resources', links: ['Help center', 'Community', 'API docs'] },
+  { title: 'Legal', links: ['Privacy', 'Terms', 'Security'] }
+];
+
+// ---- Local UI state ----
+let billing = 'monthly';   // 'monthly' | 'yearly'
+let faqOpen = 0;           // index of open FAQ, -1 for none
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// ---- Static sections (render once) ----
+$('features-grid').innerHTML = features.map(f => `
+  <div style="padding:32px;background:#fff">
+    <div style="width:40px;height:40px;border-radius:10px;margin-bottom:20px;display:flex;align-items:center;justify-content:center;font-size:18px;background:oklch(95% 0.004 90);color:oklch(16% 0.004 280)">${esc(f.icon)}</div>
+    <div style="font-weight:600;font-size:17px;margin-bottom:8px">${esc(f.title)}</div>
+    <div style="color:oklch(45% 0.006 280);font-size:14.5px;line-height:1.6">${esc(f.desc)}</div>
+  </div>`).join('');
+
+$('steps-row').innerHTML = steps.map(s => `
+  <div style="display:flex;align-items:flex-start;gap:8px">
+    <div style="width:200px;display:flex;flex-direction:column;align-items:center;gap:14px">
+      <div style="width:48px;height:48px;border-radius:50%;background:oklch(16% 0.004 280);display:flex;align-items:center;justify-content:center;font:700 17px 'Inter';color:#fff">${s.n}</div>
+      <div style="font-weight:600;font-size:16px">${esc(s.title)}</div>
+      <div style="color:oklch(45% 0.006 280);font-size:14px;line-height:1.5">${esc(s.desc)}</div>
+    </div>
+    ${s.hasArrow ? `<div style="font-size:20px;color:oklch(65% 0.006 280);margin-top:12px">→</div>` : ''}
+  </div>`).join('');
+
+$('templates-row').innerHTML = templates.map(t => `
+  <div style="flex:0 0 210px">
+    <div style="aspect-ratio:9/12;border-radius:14px;overflow:hidden;background:repeating-linear-gradient(135deg,oklch(95% 0.003 90),oklch(95% 0.003 90) 10px,oklch(92% 0.003 90) 10px,oklch(92% 0.003 90) 20px);display:flex;align-items:flex-end;padding:12px;border:1px solid oklch(0% 0 0 / .07)">
+      <span style="font:500 11px 'JetBrains Mono';color:oklch(50% 0.006 280)">${esc(t.tag)}</span>
+    </div>
+    <div style="font-weight:600;font-size:14.5px;margin-top:12px">${esc(t.name)}</div>
+  </div>`).join('');
+
+$('capabilities-col').innerHTML = capabilities.map(c => `
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;direction:${c.dir}">
+    <div style="direction:ltr;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:repeating-linear-gradient(135deg,oklch(95% 0.003 90),oklch(95% 0.003 90) 12px,oklch(92% 0.003 90) 12px,oklch(92% 0.003 90) 24px);border:1px solid oklch(0% 0 0 / .07);display:flex;align-items:center;justify-content:center">
+      <span style="font:500 12px 'JetBrains Mono';color:oklch(50% 0.006 280)">${esc(c.visualLabel)}</span>
+    </div>
+    <div style="direction:ltr">
+      <div style="font-weight:600;font-size:23px;margin-bottom:12px">${esc(c.title)}</div>
+      <div style="color:oklch(45% 0.006 280);font-size:15.5px;line-height:1.7;margin-bottom:16px">${esc(c.desc)}</div>
+      <a href="#">Learn more →</a>
+    </div>
+  </div>`).join('');
+
+$('testimonials-grid').innerHTML = testimonials.map(t => `
+  <div style="padding:28px;background:#fff">
+    <div style="color:oklch(55% 0.15 70);margin-bottom:14px">★★★★★</div>
+    <div style="font-size:15px;line-height:1.65;color:oklch(28% 0.006 280);margin-bottom:22px">"${esc(t.quote)}"</div>
+    <div style="display:flex;align-items:center;gap:11px">
+      <div style="width:34px;height:34px;border-radius:50%;background:oklch(90% 0.004 90)"></div>
+      <div>
+        <div style="font:600 14px 'Inter';color:oklch(16% 0.004 280)">${esc(t.name)}</div>
+        <div style="font-size:12.5px;color:oklch(50% 0.006 280)">${esc(t.role)}</div>
+      </div>
+    </div>
+  </div>`).join('');
+
+$('footer-cols').innerHTML = footerCols.map(col => `
+  <div>
+    <div style="font:600 13px 'Inter';color:oklch(16% 0.004 280);margin-bottom:14px">${esc(col.title)}</div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      ${col.links.map(l => `<a href="#" style="font-size:13.5px;color:oklch(48% 0.006 280)">${esc(l)}</a>`).join('')}
+    </div>
+  </div>`).join('');
+
+// ---- Pricing (interactive) ----
+function renderPricing() {
+  const yearly = billing === 'yearly';
+  const priceFor = (m, y) => yearly ? y : m;
+
+  $('btn-monthly').style.background = yearly ? 'transparent' : '#fff';
+  $('btn-monthly').style.color = yearly ? 'oklch(45% 0.006 280)' : 'oklch(16% 0.004 280)';
+  $('btn-yearly').style.background = yearly ? '#fff' : 'transparent';
+  $('btn-yearly').style.color = yearly ? 'oklch(16% 0.004 280)' : 'oklch(45% 0.006 280)';
+
+  const plans = [
+    { name: 'Free', price: '$0', period: 'forever',
+      perks: ['5 videos / month', '720p exports', 'Watermarked', 'Community support'],
+      bg: '#fff', border: '1px solid oklch(0% 0 0 / .09)',
+      popular: false, cta: 'Get started', btnBg: 'oklch(96% 0.003 90)', btnColor: 'oklch(16% 0.004 280)' },
+    { name: 'Pro', price: priceFor('$29', '$24'), period: yearly ? 'per month, billed yearly' : 'per month',
+      perks: ['Unlimited videos', '4K exports', 'No watermark', 'Priority rendering', 'Brand kit'],
+      bg: 'oklch(98% 0.006 264)', border: '2px solid oklch(50% 0.14 264)',
+      popular: true, cta: 'Choose Pro', btnBg: 'oklch(16% 0.004 280)', btnColor: '#fff' },
+    { name: 'Team', price: priceFor('$79', '$65'), period: yearly ? 'per month, billed yearly' : 'per month',
+      perks: ['Everything in Pro', 'Shared workspaces', 'Roles & permissions', 'Dedicated support'],
+      bg: '#fff', border: '1px solid oklch(0% 0 0 / .09)',
+      popular: false, cta: 'Choose Team', btnBg: 'oklch(96% 0.003 90)', btnColor: 'oklch(16% 0.004 280)' }
+  ];
+
+  $('plans-grid').innerHTML = plans.map(p => `
+    <div style="padding:32px;border-radius:18px;background:${p.bg};border:${p.border};position:relative">
+      ${p.popular ? `<div style="position:absolute;top:-13px;left:32px;font:600 11px 'Inter';padding:5px 12px;border-radius:100px;background:oklch(16% 0.004 280);color:#fff">MOST POPULAR</div>` : ''}
+      <div style="font:600 17px 'Inter';color:oklch(16% 0.004 280);margin-bottom:8px">${esc(p.name)}</div>
+      <div style="font:700 38px 'Inter';margin-bottom:4px;color:oklch(14% 0.004 280)">${esc(p.price)}</div>
+      <div style="color:oklch(48% 0.006 280);font-size:13.5px;margin-bottom:22px">${esc(p.period)}</div>
+      <div style="display:flex;flex-direction:column;gap:11px;margin-bottom:26px">
+        ${p.perks.map(perk => `<div style="display:flex;gap:9px;font-size:14px;color:oklch(35% 0.006 280)"><span style="color:oklch(50% 0.14 264)">✓</span>${esc(perk)}</div>`).join('')}
+      </div>
+      <button style="width:100%;border:none;cursor:pointer;padding:13px;border-radius:10px;font:600 14.5px 'Inter';color:${p.btnColor};background:${p.btnBg}">${esc(p.cta)}</button>
+    </div>`).join('');
+}
+$('btn-monthly').addEventListener('click', () => { billing = 'monthly'; renderPricing(); });
+$('btn-yearly').addEventListener('click', () => { billing = 'yearly'; renderPricing(); });
+renderPricing();
+
+// ---- FAQ (single-open accordion) ----
+function renderFaq() {
+  $('faq-list').innerHTML = faqData.map((f, i) => {
+    const open = faqOpen === i;
+    return `
+    <div style="background:#fff;border-bottom:1px solid oklch(0% 0 0 / .07)">
+      <button data-faq="${i}" style="width:100%;display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border:none;background:none;cursor:pointer;text-align:left;color:oklch(16% 0.004 280);font:600 15.5px 'Inter'">
+        ${esc(f.q)}
+        <span style="font-size:18px;color:oklch(50% 0.006 280);transform:${open ? 'rotate(45deg)' : 'rotate(0deg)'}">+</span>
+      </button>
+      ${open ? `<div style="padding:0 26px 22px;color:oklch(42% 0.006 280);font-size:14.5px;line-height:1.7">${esc(f.a)}</div>` : ''}
+    </div>`;
+  }).join('');
+  $('faq-list').querySelectorAll('[data-faq]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const i = Number(btn.dataset.faq);
+      faqOpen = (faqOpen === i) ? -1 : i;
+      renderFaq();
+    });
+  });
+}
+renderFaq();
+</script>
+
+</body>
+</html>
